@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LUME | Artisanal Cakes</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <link rel="stylesheet" href="../Cake/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container navbar">
+      <a href="#" class="logo">LUME<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#cakes">Cakes</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="menu-toggle" id="menuToggle">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-header">
+      <a href="#" class="logo">LUME<span>.</span></a>
+      <button class="close-menu" id="closeMenu">&times;</button>
+    </div>
+    <ul class="mobile-nav-links">
+      <li><a href="#home" class="mobile-link">Home</a></li>
+      <li><a href="#cakes" class="mobile-link">Cakes</a></li>
+      <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+      <li><a href="#testimonials" class="mobile-link">Reviews</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Elevate Every <span>Moment</span> With Artisanal Cakes</h1>
+        <p>Experience the perfect blend of tradition and innovation. Each cake is a masterpiece, handcrafted with organic ingredients and designed for unforgettable celebrations.</p>
+        <div class="hero-btns">
+          <a href="#cakes" class="btn">
+            Explore Collection
+            <i class="fas fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            Custom Orders
+            <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="300" cy="300" r="280" fill="none" stroke="#c9a97e" stroke-width="20" opacity="0.3"/>
+        <path d="M300,100 Q450,200 300,300 Q150,200 300,100" fill="none" stroke="#c9a97e" stroke-width="8" opacity="0.5"/>
+        <path d="M300,500 Q450,400 300,300 Q150,400 300,500" fill="none" stroke="#c9a97e" stroke-width="8" opacity="0.5"/>
+        <circle cx="300" cy="300" r="120" fill="none" stroke="#c9a97e" stroke-width="6" opacity="0.6"/>
+        <circle cx="300" cy="300" r="60" fill="#c9a97e" opacity="0.2"/>
+        <circle cx="150" cy="150" r="30" fill="#c9a97e" opacity="0.15"/>
+        <circle cx="450" cy="150" r="40" fill="#c9a97e" opacity="0.15"/>
+        <circle cx="450" cy="450" r="35" fill="#c9a97e" opacity="0.15"/>
+        <circle cx="150" cy="450" r="45" fill="#c9a97e" opacity="0.15"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Stats Bar -->
+  <section class="stats-bar">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <h3>10+</h3>
+          <p>Years of Excellence</p>
+        </div>
+        <div class="stat-item">
+          <h3>5000+</h3>
+          <p>Happy Customers</p>
+        </div>
+        <div class="stat-item">
+          <h3>100%</h3>
+          <p>Organic Ingredients</p>
+        </div>
+        <div class="stat-item">
+          <h3>50+</h3>
+          <p>Unique Flavors</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filters -->
+  <section class="filters" id="cakes">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Collection</span>
+        <h2>Signature Artisanal Cakes</h2>
+        <p>Each creation is a perfect balance of flavor, texture, and artistry. Discover your next celebration centerpiece.</p>
+      </div>
+      <div style="text-align: center;">
+        <div class="filter-btns">
+          <button class="filter-btn active" data-filter="all">All Cakes</button>
+          <button class="filter-btn" data-filter="chocolate">Chocolate</button>
+          <button class="filter-btn" data-filter="fruit">Fruit</button>
+          <button class="filter-btn" data-filter="classic">Classic</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="products">
+    <div class="container">
+      <div class="products-grid" id="productsGrid">
+        <!-- Products will be injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Why Choose LUME</span>
+        <h2>What Makes Us Special</h2>
+        <p>We're committed to excellence in every aspect of our craft</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <h3>100% Organic</h3>
+          <p>We source only the finest organic ingredients from local, sustainable farms to ensure the highest quality and freshest flavors.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-hand-sparkles"></i>
+          </div>
+          <h3>Handcrafted Daily</h3>
+          <p>Every cake is baked fresh to order by our skilled artisans, ensuring peak freshness and quality in every bite.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-palette"></i>
+          </div>
+          <h3>Custom Designs</h3>
+          <p>Work directly with our designers to create a one-of-a-kind cake that perfectly captures your vision and celebration.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-award"></i>
+          </div>
+          <h3>Award Winning</h3>
+          <p>Recognized by industry experts and loved by customers, our cakes have earned numerous culinary awards and accolades.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Instagram @lumecakes</span>
+        <h2>Sweet Moments Gallery</h2>
+        <p>See how our cakes become the centerpiece of unforgettable celebrations</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1562440499-64c9a6455f82?auto=format&fit=crop&w=600&q=80" alt="Wedding cake">
+          <div class="gallery-overlay">
+            <h4>Wedding Dreams</h4>
+            <p>Elegant 5-tier masterpiece</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?auto=format&fit=crop&w=600&q=80" alt="Birthday cake">
+          <div class="gallery-overlay">
+            <h4>Birthday Celebration</h4>
+            <p>Custom rainbow layers</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=600&q=80" alt="Dessert table">
+          <div class="gallery-overlay">
+            <h4>Dessert Table</h4>
+            <p>Curated selection</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1602351447937-745cb720612f?auto=format&fit=crop&w=600&q=80" alt="Chocolate cake">
+          <div class="gallery-overlay">
+            <h4>Chocolate Decadence</h4>
+            <p>Triple layer indulgence</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1558312657-b2dead52b9c1?auto=format&fit=crop&w=600&q=80" alt="Fruit cake">
+          <div class="gallery-overlay">
+            <h4>Summer Fruits</h4>
+            <p>Fresh berry perfection</p>
+          </div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1557925923-cd4648e211a0?auto=format&fit=crop&w=600&q=80" alt="Cupcakes">
+          <div class="gallery-overlay">
+            <h4>Artisan Cupcakes</h4>
+            <p>Mini masterpieces</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Customer Love</span>
+        <h2>What Our Clients Say</h2>
+        <p>Read why customers trust us for their special moments</p>
+      </div>
+      <div class="testimonials-slider">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">"LUME created the most stunning wedding cake for our big day. Not only was it absolutely beautiful, but every single guest raved about how delicious it was. Worth every penny!"</p>
+          <div class="testimonial-author">
+            <img src="https://i.pravatar.cc/150?img=5" alt="Sarah" class="author-img">
+            <div class="author-info">
+              <h4>Sarah & Michael</h4>
+              <p>Wedding Clients</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta">
+    <div class="container">
+      <h2>Ready to Create Something Amazing?</h2>
+      <p>Let us bring your sweet dreams to life with a custom artisanal cake</p>
+      <a href="#contact" class="btn">
+        Start Your Order
+        <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Visit Our Bakery</h2>
+        <p>We'd love to hear from you and help make your celebration unforgettable</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Contact Information</h3>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Phone</h4>
+              <a href="tel:+12345678900">+1 (234) 567-8900</a>
+              <p>Mon-Sat: 9AM - 7PM</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Email</h4>
+              <a href="mailto:hello@lumecakes.com">hello@lumecakes.com</a>
+              <p>We reply within 24 hours</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Location</h4>
+              <p>123 Artisan Lane<br>Downtown District<br>New York, NY 10001</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <div class="contact-details">
+              <h4>Hours</h4>
+              <p>Monday - Friday: 9AM - 7PM<br>Saturday: 10AM - 6PM<br>Sunday: Closed</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-map">
+          <div class="map-placeholder">
+            <i class="fas fa-map-marked-alt"></i>
+            <h3>Visit Us</h3>
+            <p>123 Artisan Lane, Downtown District<br>New York, NY 10001</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-about">
+          <h3>LUME<span style="color: var(--primary)">.</span></h3>
+          <p>Creating memorable moments through artisanal cakes since 2014. Every cake tells a story, and we're honored to be part of yours.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#cakes">Our Cakes</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Custom Orders</a></li>
+            <li><a href="#">Wedding Cakes</a></li>
+            <li><a href="#">Corporate Events</a></li>
+            <li><a href="#">Catering</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Information</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Delivery Info</a></li>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 LUME Artisanal Cakes. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Terms of Service</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top" id="scrollTop">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <div class="overlay" id="overlay"></div>
+
+  <script src="../Cake/script.js"></script>
+</body>
+</html>
